@@ -1,0 +1,17 @@
+[
+  {
+    "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Asmod3usX/CloudX",
+    "fileSize": 74677,
+    "status": 1,
+    "language": "id",
+    "authors": ["Asmod3usX"],
+    "tvTypes": ["TvSeries", "Movie", "Anime", "AsianDrama"],
+    "version": 1,
+    "internalName": "Moviebox",
+    "description": "Moviebox - Nonton Movie dan TV Series",
+    "url": "https://raw.githubusercontent.com/Asmod3usX/CloudX/main/builds/Moviebox.cs3",
+    "name": "Moviebox"
+  }
+]
